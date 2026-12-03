@@ -2,6 +2,12 @@
 
 A real-time computer vision application that detects physical playing cards from a webcam feed using a custom-trained YOLO model and automatically classifies 5-card poker hands.
 
+## Demo
+
+![Poker Hand Detector Demo](assets/demo.jpg)
+
+*Real-time detection of playing cards and classification of a **Full House** hand (`Your Hand: Full House`).*
+
 ---
 
 ## Objective
@@ -58,6 +64,8 @@ The system follows a two-stage pipeline separating **deep-learning card detectio
 
 ```text
 .
+├── assets/
+│   └── demo.jpg             # Sample output screenshot ("Your Hand: Full House")
 ├── Poker-Hand-Detector.py   # Live webcam capture, YOLO inference, and UI overlay
 ├── PokerHandFunction.py     # Rule-based 5-card poker hand classifier & test cases
 ├── playingCards.pt          # Trained YOLO model weights for 52 playing card classes
